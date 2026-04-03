@@ -1,0 +1,56 @@
+/* --- Margin и Padding --- */
+
+.box {
+  background: #e0e8ff;
+  border: 2px solid #4a6bd1;
+  width: 150px;
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.margin {
+  margin: 30px;
+}
+
+.padding {
+  padding: 30px;
+}
+
+/* --- Width и Height --- */
+
+.size-box {
+  width: 200px;
+  height: 100px;
+  background: #d1ffd6;
+  border: 2px solid #37a13f;
+  margin-bottom: 15px;
+}
+
+/* --- Display --- */
+
+.display-block {
+  display: block;
+  background: #ffd1d1;
+  border: 2px solid #d13636;
+  margin-bottom: 10px;
+}
+
+.display-inline {
+  display: inline-block;
+  background: #fff0b1;
+  border: 2px solid #d19f36;
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+
+/* --- Box Model --- */
+
+.box-model {
+  width: 120px;
+  height: 120px;
+  padding: 20px;
+  border: 5px dashed #6c6c6c;
+  margin: 20px;
+  background: #f0f0f0;
+}
